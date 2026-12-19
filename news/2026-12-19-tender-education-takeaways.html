@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <title>从临床到教育：Tender 从灵溪会议带走的五个设计原则 — Tender Research</title>
+  <meta name="description" content="Tender Research 对灵溪人工智能与精神健康大会的跨场景解读：把临床精神健康 AI 的证据、纵向状态、过程评测、人机责任链和隐私计算，转化为教育心智化的五个设计原则。">
+  <meta property="og:title" content="从临床到教育：Tender 从灵溪会议带走的五个设计原则">
+  <meta property="og:description" content="Tender Research 对灵溪人工智能与精神健康大会的跨场景解读：把临床精神健康 AI 的证据、纵向状态、过程评测、人机责任链和隐私计算，转化为教育心智化的五个设计原则。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://research.tender.org.cn/news/2026-12-19-tender-education-takeaways.html">
+  <link rel="canonical" href="https://research.tender.org.cn/news/2026-12-19-tender-education-takeaways.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#f8f4f3;--paper-deep:#f1ebe8;--card:#fffdf9;--ink:#1c1917;--muted:#6b625d;--line:#ddd5d0;--accent:#ea4314;--accent-soft:#fbe9e2;--green:#4b644a;--green-soft:#edf2ea}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.8}
+    a{color:inherit}
+    .site-header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px max(24px,calc((100vw - 1120px)/2));border-bottom:1px solid rgba(221,213,208,.86);background:rgba(248,244,243,.95);backdrop-filter:blur(16px)}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+    .brand-mark{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:var(--ink);color:#fff;font-family:"Source Serif 4","Noto Serif SC",serif;font-weight:700;font-size:20px}
+    .brand strong{display:block;font-family:"Source Serif 4","Noto Serif SC",serif;font-size:18px;letter-spacing:-.02em;line-height:1.2}
+    .brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:.08em;margin-top:2px}
+    .nav{display:flex;flex-wrap:wrap;gap:20px;font-size:13px;font-weight:600}
+    .nav a{color:var(--muted);text-decoration:none}
+    .nav a:hover{color:var(--accent)}
+    .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+    .article-head{padding:70px 0 44px;border-bottom:1px solid var(--line)}
+    .back-link{display:inline-flex;align-items:center;gap:7px;color:var(--muted);text-decoration:none;font-size:13px;font-weight:600;margin-bottom:28px}
+    .back-link:hover{color:var(--accent)}
+    .meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;color:var(--muted);font-size:12px}
+    .tag{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;background:var(--green-soft);color:var(--green);font-weight:700}
+    .article-head h1{font-family:"Source Serif 4","Noto Serif SC",serif;font-size:clamp(34px,5.6vw,62px);line-height:1.2;letter-spacing:-.035em;margin:20px 0 18px;max-width:920px}
+    .deck{font-family:"Source Serif 4","Noto Serif SC",serif;font-size:22px;line-height:1.65;color:var(--muted);max-width:780px;margin:0}
+    .article-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:54px;padding:46px 0 76px;align-items:start}
+    .prose{font-family:"Source Serif 4","Noto Serif SC",serif;font-size:18.5px;line-height:2;color:#2b2724}
+    .prose p{margin:0 0 22px}
+    .prose .lead{font-size:22px;line-height:1.85;color:var(--ink);padding-bottom:10px}
+    .prose h2{font-size:28px;line-height:1.35;letter-spacing:-.02em;margin:42px 0 16px;color:var(--ink)}
+    .prose blockquote{margin:30px 0;padding:20px 24px;border-left:3px solid var(--accent);background:var(--accent-soft);font-size:25px;line-height:1.55;color:var(--ink)}
+    .prose ul{margin:0 0 24px;padding-left:1.25em}
+    .prose li{margin:8px 0;padding-left:4px}
+    .prose .handnote{font-size:18px;line-height:2;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+    .event-card{position:sticky;top:88px;background:var(--paper-deep);border:1px solid var(--line);border-radius:16px;padding:22px;font-family:"Noto Sans SC",sans-serif;font-size:13px}
+    .event-card h2{font-family:"Source Serif 4","Noto Serif SC",serif;font-size:18px;margin:0 0 16px}
+    .event-card dl{margin:0;display:grid;gap:14px}
+    .event-card dt{font-size:11px;color:var(--muted);margin-bottom:2px}
+    .event-card dd{margin:0;font-weight:600;line-height:1.65}
+    .event-card .note{margin:18px 0 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);line-height:1.75}
+    .event-card a{display:inline-flex;margin-top:14px;color:var(--accent);font-weight:700;text-decoration:none}
+    .article-foot{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--muted);font-size:12px}
+    .article-foot a{font-weight:700;text-decoration:none}
+    .article-foot a:hover{color:var(--accent)}
+    .site-footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);font-size:12px}
+    .site-footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+    .site-footer a{text-decoration:none;font-weight:600}
+    .site-footer a:hover{color:var(--accent)}
+    @media(max-width:820px){.site-header{align-items:flex-start}.nav{gap:12px;font-size:12px}.wrap{padding:0 18px}.article-head{padding-top:48px}.article-layout{grid-template-columns:1fr;gap:32px}.event-card{position:static}.deck{font-size:19px}.prose{font-size:17px}.prose .lead{font-size:20px}.prose h2{font-size:25px}}
+    @media print{.site-header,.site-footer,.event-card,.back-link{display:none}.article-head{padding-top:20px}.article-layout{display:block}}
+  
+    /* Shared research-journal header */
+    .site-header{padding:0 max(20px,calc((100vw - 1200px)/2));height:56px;align-items:center;border-bottom:1px solid rgba(234,67,20,.3);background:rgba(248,244,243,.95);backdrop-filter:blur(12px)}
+    .header-inner{width:100%;height:100%;display:flex;align-items:center;justify-content:space-between;gap:32px}
+    .brand-word{font-family:"Source Serif 4","Noto Serif SC",serif;font-size:20px;font-weight:700;letter-spacing:-.025em;color:var(--ink);text-decoration:none;white-space:nowrap;flex:none}
+    .brand-word:hover{color:var(--accent)}
+    .primary-nav{display:flex;align-items:center;gap:24px;font-size:14px;font-weight:500;white-space:nowrap}
+    .primary-nav a{padding:5px 0;color:#57534e;text-decoration:none;border-bottom:2px solid transparent;transition:color .16s ease,border-color .16s ease}
+    .primary-nav a:hover{color:var(--ink)}
+    .primary-nav a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent)}
+    .index-button{display:inline-flex;align-items:center;justify-content:center;padding:6px 16px;border-radius:4px;background:var(--accent);color:#fff;font-size:12px;font-weight:500;text-decoration:none;white-space:nowrap;flex:none}
+    .index-button:hover{background:#d6390c;color:#fff}
+    @media(max-width:767px){.primary-nav{display:none}}
+      .figure-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:30px 0 34px}
+    .shot{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+    .shot img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+    .shot figcaption{padding:10px 14px;font-family:"Noto Sans SC",sans-serif;font-size:12px;color:var(--muted)}
+    @media(max-width:700px){.figure-grid{grid-template-columns:1fr}}
+    .prose table{width:100%;border-collapse:collapse;margin:22px 0 30px;font-family:"Noto Sans SC",sans-serif;font-size:14px;line-height:1.7}
+    .prose th,.prose td{padding:11px 12px;border:1px solid var(--line);text-align:left;vertical-align:top}
+    .prose th{background:var(--paper-deep);font-weight:700}
+    .series-nav{margin:34px 0 0;padding:20px 22px;border:1px solid var(--line);border-radius:14px;background:var(--paper-deep);font-family:"Noto Sans SC",sans-serif;font-size:13px}
+    .series-nav h2{font-family:"Source Serif 4","Noto Serif SC",serif;font-size:18px;margin:0 0 10px}
+    .series-nav ol{margin:0;padding-left:1.3em}.series-nav li{margin:6px 0}.series-nav a{color:var(--accent);text-decoration:none}
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand-word" href="../" aria-label="Tender Research 研究志首页">Tender</a>
+    <nav class="primary-nav" aria-label="主导航">
+      <a href="../">总览导读</a>
+      <a aria-current="page" href="../news.html">项目动态</a>
+      <a href="../#act-1-2">预测外化</a>
+      <a href="../#act-3">个体世界</a>
+      <a href="../#act-4">共同世界</a>
+      <a href="../#appendix">附录边界</a>
+    </nav>
+    <a class="index-button" href="../" aria-label="返回研究志打开目录索引">目录索引</a>
+  </div>
+</header>
+<main class="wrap">
+  <header class="article-head">
+    <a class="back-link" href="../news.html">← 返回项目动态时间轴</a>
+    <div class="meta"><time datetime="2026-12-19">2026.12.19</time><span>灵溪人工智能与精神健康大会</span><span class="tag">Tender 观察</span><span>系列 05</span></div>
+    <h1>从临床到教育：Tender 从灵溪会议带走的五个设计原则</h1>
+    <p class="deck">教育不是缩小版的精神科，但两者面对同一个底层问题：怎样在有限证据中持续估计一个人的状态，给出最小必要的支持，让真实的人负责，并让结果可以验证。</p>
+  </header>
+  <div class="article-layout">
+    <article class="prose">
+      <p class="lead">灵溪人工智能与精神健康大会讨论的是临床精神健康，但它对 Tender 的教育心智化系统有直接的方法论价值。Tender Research 根据会议录音转写与公开资料，提炼出五个设计原则：既要把临床级的严谨带进教育，也要清楚哪些临床能力不能、也不应该直接搬进学校。</p>
+
+      <h2>原则一：先理解人，再谈机器</h2>
+      <p>罗跃嘉教授在报告中反复强调，情感智能需要以情绪结构、神经机制和个体差异为基础。对 Tender 来说，这意味着不能把“心智化”简化成从一段文字里识别几个情绪标签，也不能把一次课堂发言、一次作业错误或一条手环记录当成稳定结论。</p>
+      <p>Tender 的认知与情绪建模应当从两条通道出发：认知侧记录学习者如何理解、记忆、迁移和形成知识森林；情绪侧记录唤醒、负荷、恢复和关系安全感的变化。两者相互影响，但不能互相替代。AI 的作用是把多源线索整理成可检验的状态假设，再由教师、心理老师和学生本人确认真实意义。</p>
+
+      <h2>原则二：用跨会话轨迹替代单点标签</h2>
+      <p>Lyncia-o1 和 Omni-PsyBench 的共同突破，是把评价单位从“一句话”改成“多次会话的完整过程”：来访者会回来，状态会变化，咨询师需要记住目标和阶段。这与 Tender 对成长的理解高度一致。一个孩子的学习状态不是在某一秒钟被决定的，而是在课堂、作业、同伴交往、家庭反馈和教师支持中逐步显现。</p>
+      <p>因此，Tender 的“认知终身学籍”应该记录轨迹，而不是只存一个分数：知识点的前测、支持动作、后续新题/迁移题、学习策略变化、情绪波动和恢复过程，都要按时间轴连接。快变量用于即时支持，慢变量——关系、信任、学习习惯、长期动机——用于锚定方向，避免被一次事件带偏。</p>
+
+      <h2>原则三：用过程和多方视角替代单一分数</h2>
+      <p>会议展示的 Omni-PsyBench 评测体系，把咨询拆成评估与个案概念化、干预、巩固等阶段，并把危机处置、结束质量和来访者侧指标单独列出；共情评测则强调“来访者感知到的共情”，并计划结合来访者、咨询师和督导师三方视角。这个设计对教育系统的启发非常直接：</p>
+      <table>
+        <thead><tr><th>临床会议的评测启发</th><th>Tender Education 的设计动作</th><th>可验收证据</th></tr></thead>
+        <tbody>
+          <tr><td>不只看最终答案，还看过程</td><td>分别评估证据采集、状态假设、支持动作、反馈回流</td><td>任务闭环率、教师确认率、支持后证据变化</td></tr>
+          <tr><td>共情要看被支持者的感受</td><td>学生、教师、家长多方反馈，不只让 AI 评审 AI</td><td>学生安全感、教师可用性、家长理解度</td></tr>
+          <tr><td>危机处置独立于普通对话</td><td>把危机识别、升级、转介和复盘从日常任务中单列</td><td>风险升级时限、真人接手率、复盘完成率</td></tr>
+          <tr><td>过程有阶段，不是一张平均分</td><td>把知识森林的“点亮—开花—结果—回落”做成状态机</td><td>每阶段来源、确认人、时间与结果证据</td></tr>
+        </tbody>
+      </table>
+      <p>Tender 需要建立自己的“教育心智化评测基准”，但它的核心指标不能只是“像不像老师说话”，而应该包括：教师是否更早看见需要支持的学生，支持动作是否及时，学生是否感到被理解，结果是否能在新情境中复现，以及学生和监护人的权利是否被尊重。公开心理咨询榜单可以作为辅助参照，不能替代教育场景的真实试点。</p>
+
+      <h2>原则四：从 AI 替代，走向人 + AI 的责任链</h2>
+      <p>会议多位讲者都强调，AI 不能独立承担治疗责任；通用模型可以承担规模化、连续、重复、客观的工作，但方向、关系、伦理和危机处置必须由人负责。灵溪实验室也明确把“人 + AI”作为服务闭环，而不是让 AI 替代咨询师。</p>
+      <p>这对 Tender Education 的角色设计尤为重要。班主任负责班级关怀、家长沟通和风险升级；心理老师/心理咨询师负责专业判断和危机处置；学科老师/助教负责学科支持和结果复核；AI 负责整理证据、生成候选、提醒异常、保留日志，但不能替任何人签字。尤其在 8–14 岁、未成年人、课堂和家庭交叉的场景中，系统的每一次自动化都可能影响孩子的自我认知，必须保留人工确认、更正和申诉。</p>
+
+      <h2>原则五：数据不出域、多模态协同、公共评测</h2>
+      <p>会议关于数据困境和隐私边界的讨论，为 Tender 的数据架构提供了三条直接约束：第一，原始数据不出校、最小必要、分用途授权；第二，多模态信号要动态加权并标注不确定性，语音、手环、作业和课堂记录不能简单拼成“完整画像”；第三，用于评测和研究的合成数据、脱敏数据与公开数据，要遵守许可、伦理和可追溯原则。</p>
+      <p>这与 Tender 的核心原则一致：学生和监护人可授权、可拒绝、可查阅、可更正、可删除、可撤回；手环与 ECG 等生理信号只作为辅助线索，不直接输出具体情绪诊断；危机识别即使接入外部 API，也只能作为提示层，必须转交真人支持链。开源和公共评测是行业的共同基础设施，但教育数据中的个人隐私和未成年人权益不能以“开放”为名被稀释。</p>
+
+      <h2>把灵溪会议的两个问题带回教育</h2>
+      <p>周慧宇教授在报告结尾提出：在专业资源极度匮乏的地区，不完美的 AI 支持与完全没有专业支持之间，伦理底线应该划在哪里？这个问题在教育场景同样存在：在心理老师不足、班主任超负荷的学校，Tender 应该提供多少支持，什么时候必须转介，谁来承担最终责任？</p>
+      <p>答案不能由技术团队单独决定。Tender 需要建立由教育管理者、班主任、心理老师、家长、学生、伦理法务和算法团队共同参与的治理机制；也需要通过真实试点而非想象来验证：教师是否真的减负，学生是否感到更被理解，风险是否被更早发现，数据权利是否可执行，负面结果是否被保留。</p>
+
+      <h2>Tender 的下一步</h2>
+      <ul>
+        <li>建立 Tender Education 心智化评测协议：把状态、支持动作、结果和多方视角分开，遵循 E0–E5 证据等级；</li>
+        <li>在 1 个区县、3—5 所学校做 90 天试点，记录教师确认、学生反馈、家长报告与危机升级的真实过程；</li>
+        <li>把 Omni-PsyBench 等公开评测作为辅助外部参照，比较咨询与危机能力，但不写成教育效果；</li>
+        <li>把数据不出域、敏感个人信息单独同意、未成年人保护和心理危机真人升级链做进产品验收；</li>
+        <li>在合法合规、去标识和伦理审查前提下，开放 Tender 的评测协议、合成数据与负结果，参与行业公共基础设施共建。</li>
+      </ul>
+
+      <blockquote>Tender 要做的不是把精神科搬进学校，而是把灵溪会议所强调的证据、边界、纵向状态和真人协同，变成每个孩子身边的成长支持环境。</blockquote>
+      <p>从临床到教育，技术会变，场景会变，但底线不变：理解一个人，不能靠给他贴标签；帮助一个人，不能靠替代他的选择；验证一个系统，不能靠漂亮的故事，而要靠可复现的证据和真实的结果。</p>
+      <div class="article-foot"><span>Tender Research Group · 灵溪会议深度观察</span><a href="../news.html">回到项目动态时间轴 →</a></div>
+      <nav class="series-nav" aria-label="灵溪人工智能与精神健康大会深度观察系列"><h2>灵溪人工智能与精神健康大会 · 深度观察系列</h2><ol><li><a href="./2026-12-19-lingxi-conference-overview.html">会议综述</a></li><li><a href="./2026-12-19-data-privacy-value-alignment.html">数据困境、隐私边界与价值对齐</a></li><li><a href="./2026-12-19-affective-neuroscience-ai.html">先理解人，再谈机器</a></li><li><a href="./2026-12-19-multisession-models-evaluation.html">从“会共情”到“会问诊”</a></li><li><a href="./2026-12-19-tender-education-takeaways.html">从临床到教育：Tender 的五个设计原则</a></li></ol></nav>
+    </article>
+    <aside class="event-card" aria-label="本文要点">
+      <h2>五个设计原则</h2>
+      <dl>
+        <div><dt>01</dt><dd>先理解人，再谈机器</dd></div>
+        <div><dt>02</dt><dd>用跨会话轨迹替代单点标签</dd></div>
+        <div><dt>03</dt><dd>用过程和多方视角替代单一分数</dd></div>
+        <div><dt>04</dt><dd>从 AI 替代走向人 + AI 责任链</dd></div>
+        <div><dt>05</dt><dd>数据不出域、多模态协同、公共评测</dd></div>
+      </dl>
+      <p class="note">本文是 Tender Research 根据会议录音转写与公开资料形成的教育场景解读，不代表灵溪实验室与 Tender 已建立合作；教育产品和临床研究的适应边界需通过独立试点、伦理审查与专业评估验证。</p>
+      <a href="../news.html">查看项目时间轴 →</a>
+    </aside>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Tender Research Group</span>
+    <span><a href="../">研究志</a> · <a href="../news.html">项目动态</a> · <a href="https://github.com/MK60DN/Tender-Research" target="_blank" rel="noreferrer">GitHub</a></span>
+  </div>
+</footer>
+</body>
+</html>
