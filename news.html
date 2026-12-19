@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <title>项目动态 — Tender Research</title>
+  <meta name="description" content="Tender Research 项目动态：记录 Tender 在科学、教育与公共创新现场的研究、交流与进展。">
+  <meta property="og:title" content="项目动态 — Tender Research">
+  <meta property="og:description" content="记录 Tender 在科学、教育与公共创新现场的研究、交流与进展。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://research.tender.org.cn/news.html">
+  <link rel="canonical" href="https://research.tender.org.cn/news.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#f8f4f3;--paper-deep:#f1ebe8;--card:#fffdf9;--ink:#1c1917;--muted:#6b625d;--line:#ddd5d0;--accent:#ea4314;--accent-soft:#fbe9e2;--green:#4b644a;--green-soft:#edf2ea}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.8}
+    a{color:inherit}
+    .site-header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px max(24px,calc((100vw - 1120px)/2));border-bottom:1px solid rgba(221,213,208,.86);background:rgba(248,244,243,.94);backdrop-filter:blur(16px)}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+    .brand-mark{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:var(--ink);color:#fff;font-family:"Source Serif 4","Noto Serif SC",serif;font-weight:700;font-size:20px}
+    .brand strong{display:block;font-family:"Source Serif 4","Noto Serif SC",serif;font-size:18px;letter-spacing:-.02em;line-height:1.2}
+    .brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:.08em;margin-top:2px}
+    .nav{display:flex;flex-wrap:wrap;gap:20px;font-size:13px;font-weight:600}
+    .nav a{color:var(--muted);text-decoration:none}
+    .nav a:hover,.nav a[aria-current="page"]{color:var(--accent)}
+    .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+    .hero{padding:84px 0 54px;border-bottom:1px solid var(--line)}
+    .eyebrow{font-family:"Source Serif 4",serif;font-size:11px;font-weight:700;letter-spacing:.18em;color:var(--accent)}
+    .hero h1{font-family:"Source Serif 4","Noto Serif SC",serif;font-size:clamp(42px,7vw,78px);line-height:1.08;letter-spacing:-.04em;margin:16px 0 20px}
+    .hero p{max-width:700px;margin:0;color:var(--muted);font-size:17px;line-height:1.95}
+    .timeline-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:42px 0 18px}
+    .timeline-head h2{font-family:"Source Serif 4","Noto Serif SC",serif;font-size:24px;margin:0}
+    .timeline-head span{font-size:12px;color:var(--muted)}
+    .story{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 24px 70px rgba(46,31,24,.06)}
+    .story-top{padding:32px 36px 26px;border-bottom:1px solid var(--line);background:linear-gradient(135deg,rgba(234,67,20,.055),rgba(75,100,74,.045))}
+    .meta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;color:var(--muted);font-size:12px;letter-spacing:.02em}
+    .tag{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;background:var(--green-soft);color:var(--green);font-weight:700}
+    .story h3{font-family:"Source Serif 4","Noto Serif SC",serif;font-size:clamp(28px,4.3vw,46px);line-height:1.25;letter-spacing:-.025em;margin:18px 0 12px}
+    .deck{font-family:"Source Serif 4","Noto Serif SC",serif;font-size:20px;color:var(--muted);margin:0}
+    .story-body{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:44px;padding:38px 36px 44px}
+    .prose{font-family:"Source Serif 4","Noto Serif SC",serif;font-size:19px;line-height:2;color:#2b2724}
+    .prose p{margin:0 0 22px}
+    .prose p:first-child::first-letter{float:left;font-size:58px;line-height:.92;padding:8px 10px 0 0;color:var(--accent);font-weight:700}
+    .prose .pull{margin:30px 0;padding:18px 22px;border-left:3px solid var(--accent);background:var(--accent-soft);font-family:"Source Serif 4","Noto Serif SC",serif;font-size:22px;line-height:1.6;color:var(--ink)}
+    .ascii-card{background:var(--paper-deep);border:1px solid var(--line);border-radius:16px;padding:22px;align-self:start;font-size:13px}
+    .ascii-card h4{margin:0 0 16px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+    .ascii-card dl{margin:0;display:grid;gap:14px}
+    .ascii-card dt{font-size:11px;color:var(--muted);margin-bottom:2px}
+    .ascii-card dd{margin:0;font-weight:600;line-height:1.65}
+    .source-link{display:inline-flex;align-items:center;gap:6px;margin-top:18px;padding:8px 12px;border:1px solid rgba(234,67,20,.28);border-radius:9px;background:#fff;color:var(--accent);font-weight:700;text-decoration:none;font-size:12px}
+    .source-link:hover{background:var(--accent-soft)}
+    .story-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:18px 36px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+    .story-foot a{color:var(--ink);font-weight:600;text-decoration:none}
+    .story-foot a:hover{color:var(--accent)}
+    .upcoming{margin:28px 0 80px;padding:22px 24px;border:1px dashed var(--line);border-radius:14px;color:var(--muted);font-size:14px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .upcoming strong{color:var(--ink)}
+    .site-footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);font-size:12px}
+    .site-footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+    .site-footer a{text-decoration:none;font-weight:600}
+    .site-footer a:hover{color:var(--accent)}
+    @media(max-width:840px){.story-body{grid-template-columns:1fr;gap:28px}.ascii-card{max-width:none}.hero{padding-top:58px}}
+    @media(max-width:600px){.site-header{align-items:flex-start}.nav{gap:12px;font-size:12px}.wrap{padding:0 18px}.story-top,.story-body,.story-foot{padding-left:22px;padding-right:22px}.prose{font-size:17px}.timeline-head{align-items:flex-start;flex-direction:column;gap:4px}.upcoming{align-items:flex-start;flex-direction:column}}
+    @media print{.site-header,.site-footer,.upcoming,.source-link{display:none}.hero{padding-top:24px}.story{box-shadow:none}.story-body{display:block}}
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="./" aria-label="Tender Research 研究志首页">
+    <span class="brand-mark">T</span>
+    <span><strong>Tender Research</strong><small>项目动态 · Project News</small></span>
+  </a>
+  <nav class="nav" aria-label="主导航">
+    <a href="./">研究志</a>
+    <a aria-current="page" href="./news.html">项目动态</a>
+    <a href="./#appendix">证据边界</a>
+  </nav>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="eyebrow">PROJECT UPDATES / 2026</div>
+    <h1>项目动态</h1>
+    <p>记录 Tender 在科学、教育与公共创新现场的研究、交流与进展。第一篇，从上海科学会堂开始。</p>
+  </section>
+  <div class="timeline-head">
+    <h2>最新动态</h2>
+    <span>已发布 1 篇 · 持续更新</span>
+  </div>
+  <article class="story" id="2026-11-11">
+    <div class="story-top">
+      <div class="meta">
+        <time datetime="2026-11-11">2026.11.11</time>
+        <span>上海 · 科学会堂</span>
+        <span class="tag">项目动态</span>
+      </div>
+      <h3>参与首届“社会力量支持基础研究”大会</h3>
+      <p class="deck">如何让社会的力量，托举起底层创新？</p>
+    </div>
+    <div class="story-body">
+      <div class="prose">
+        <p>11月11日，上海科学会堂。很荣幸作为参会嘉宾，参与首届“社会力量支持基础研究”大会。</p>
+        <p>从天桥脑科学研究院的前沿探索，到《中国慈善家》的科学慈善倡议，都在探讨同一个命题：如何让社会的力量，托举起底层创新？</p>
+        <p>过去几年，我一直在思考：如何将认知科学与心智化理论，变成真正能感知学习者状态的 AI 底座（Tender），挖掘并验证人类潜力，促进真正的创新，并寻找可持续的金融模式。</p>
+        <p>期待这两天与顶尖科学家、慈善家和产业前辈们交流，寻路、建构。</p>
+        <div class="pull">寻路，建构。</div>
+      </div>
+      <aside class="ascii-card" aria-label="项目动态信息">
+        <h4>Event Note</h4>
+        <dl>
+          <div><dt>日期</dt><dd>2026年11月11日</dd></div>
+          <div><dt>地点</dt><dd>上海科学会堂</dd></div>
+          <div><dt>议题</dt><dd>社会力量支持基础研究</dd></div>
+          <div><dt>记录</dt><dd>Tender Research 项目动态</dd></div>
+        </dl>
+        <a class="source-link" href="https://mp.weixin.qq.com/s/VfsYupM3g4PQ9ZuKGzz4LQ" target="_blank" rel="noreferrer">查看活动预告原文 ↗</a>
+      </aside>
+    </div>
+    <div class="story-foot">
+      <span>Tender Research Group · 项目动态</span>
+      <a href="./">← 返回研究志</a>
+    </div>
+  </article>
+  <div class="upcoming">
+    <span><strong>持续更新：</strong>新的研究进展、合作交流和项目现场记录将陆续发布在这里。</span>
+    <a href="./">回到研究志 →</a>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Tender Research Group</span>
+    <span><a href="./">研究志</a> · <a href="https://github.com/MK60DN/Tender-Research" target="_blank" rel="noreferrer">GitHub</a></span>
+  </div>
+</footer>
+</body>
+</html>
